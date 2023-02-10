@@ -3,7 +3,12 @@
 Build the ***Docker Image*** without using ***cached*** versions of previous image build stages.
 
 ```bash
-sudo docker build -f php-7-4-apache.Dockerfile --target php-7-4-build --no-cache -t php-7-4-web-server:latest .
+sudo docker build \
+    -f php-7-4-apache.Dockerfile \
+    --target php-7-4-build \
+    --no-cache \
+    -t php-7-4-web-server:latest \
+    .
 ```
 
 ## Notes

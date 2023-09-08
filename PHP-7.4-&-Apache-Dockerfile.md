@@ -16,9 +16,8 @@ An old version of ***PHP*** that some codebase sites still require to emulate a 
 - nodejs
 - default-mysql-client
 - vim
-- npm i npm@`$NPM_VERSION` -g 
-
-    Uses a `.env` ***build-arg*** called ***NPM_VERSION*** to specify the npm version.
+- npm i npm@`$NPM_VERSION` -g
+   - Uses a `.env` ***build-arg*** called ***NPM_VERSION*** to specify the npm version.
 - yaml
 
 ## PHP Extensions
